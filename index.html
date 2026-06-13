@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Play Casino — Where Legends Are Made</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&family=Josefin+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header id="site-header">
+    <div class="header-inner container">
+      <!-- Logo -->
+      <a href="#" class="logo">
+        <span class="logo-crown">♛</span>
+        <span class="logo-text">Royal<span class="gold">Play</span></span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-links" id="nav-links">
+        <a href="#games">Games</a>
+        <a href="#promotions">Promotions</a>
+        <a href="#live-casino">Live Casino</a>
+        <a href="#vip">VIP Club</a>
+        <a href="#support">Support</a>
+      </nav>
+
+      <!-- Auth Buttons -->
+      <div class="header-actions">
+        <button class="btn btn-ghost" onclick="openModal('login-modal')">Log In</button>
+        <button class="btn btn-gold" onclick="openModal('register-modal')">Join Now</button>
+      </div>
+
+      <!-- Hamburger (Mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-overlay"></div>
+
+    <!-- Floating card decorations -->
+    <div class="hero-cards">
+      <div class="floating-card card-1">♠</div>
+      <div class="floating-card card-2">♥</div>
+      <div class="floating-card card-3">♦</div>
+      <div class="floating-card card-4">♣</div>
+    </div>
+
+    <div class="container hero-content">
+      <p class="hero-eyebrow">Welcome to the pinnacle of online gaming</p>
+      <h1 class="hero-title">Where <span class="gold-gradient">Legends</span><br>Are Made</h1>
+      <p class="hero-sub">Over 500 premium games, live dealers, and jackpots that change lives. Your royal experience awaits.</p>
+      <div class="hero-actions">
+        <a href="#games" class="btn btn-gold btn-lg">Explore Games</a>
+        <button class="btn btn-outline btn-lg" onclick="openModal('register-modal')">Claim Bonus →</button>
+      </div>
+      <div class="hero-badges">
+        <div class="badge"><span class="badge-num">500+</span><span class="badge-label">Games</span></div>
+        <div class="badge-divider"></div>
+        <div class="badge"><span class="badge-num">$5M+</span><span class="badge-label">Monthly Jackpots</span></div>
+        <div class="badge-divider"></div>
+        <div class="badge"><span class="badge-num">24/7</span><span class="badge-label">Live Support</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TICKER BAR ========== -->
+  <div class="ticker-bar">
+    <div class="ticker-inner">
+      <span class="ticker-item">🏆 JohnD. won <strong>$84,200</strong> on Mega Fortune</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">🎰 Sarah K. hit <strong>$12,500</strong> on Book of Ra</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">💎 Mike R. won <strong>$250,000</strong> Jackpot</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">🃏 Emma W. took <strong>$9,800</strong> at Blackjack</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">🎲 Tom L. won <strong>$32,100</strong> on Roulette</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">🏆 JohnD. won <strong>$84,200</strong> on Mega Fortune</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">🎰 Sarah K. hit <strong>$12,500</strong> on Book of Ra</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">💎 Mike R. won <strong>$250,000</strong> Jackpot</span>
+    </div>
+  </div>
+
+  <!-- ========== GAMES SECTION ========== -->
+  <section class="games-section" id="games">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Premium Collection</p>
+        <h2 class="section-title">Choose Your Game</h2>
+        <p class="section-desc">From classic table games to immersive slots — find your next big win.</p>
+      </div>
+
+      <!-- Search & Filter -->
+      <div class="games-toolbar">
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input type="text" id="game-search" class="search-input" placeholder="Search games..." />
+        </div>
+        <div class="filter-tabs" id="filter-tabs">
+          <button class="filter-tab active" data-filter="all">All</button>
+          <button class="filter-tab" data-filter="slots">Slots</button>
+          <button class="filter-tab" data-filter="table">Table</button>
+          <button class="filter-tab" data-filter="live">Live</button>
+          <button class="filter-tab" data-filter="jackpot">Jackpot</button>
+        </div>
+      </div>
+
+      <!-- ---- 1. SLOT MACHINES ---- -->
+      <div class="category-block" data-category="slots">
+        <div class="category-header">
+          <div>
+            <h3 class="category-title">🎰 Slot Machines</h3>
+            <p class="category-desc">Spin to win across hundreds of themed adventures.</p>
+          </div>
+          <a href="#" class="view-all">View All →</a>
+        </div>
+        <div class="games-grid" id="slots-grid">
+          <!-- Slot cards injected by JS -->
+        </div>
+      </div>
+
+      <!-- ---- 2. ROULETTE ---- -->
+      <div class="category-block" data-category="table">
+        <div class="category-header">
+          <div>
+            <h3 class="category-title">🎡 Roulette</h3>
+            <p class="category-desc">European, American & French variations available.</p>
+          </div>
+        </div>
+        <div class="roulette-container">
+          <div class="roulette-wheel-wrap">
+            <canvas id="roulette-canvas" width="320" height="320"></canvas>
+            <div class="roulette-center">♛</div>
+            <div class="roulette-pointer">▼</div>
+          </div>
+          <div class="roulette-controls">
+            <h4>Place Your Bet</h4>
+            <div class="bet-grid">
+              <button class="bet-chip chip-red" data-bet="red">Red</button>
+              <button class="bet-chip chip-black" data-bet="black">Black</button>
+              <button class="bet-chip chip-green" data-bet="green">0</button>
+              <button class="bet-chip chip-gold" data-bet="odd">Odd</button>
+              <button class="bet-chip chip-gold" data-bet="even">Even</button>
+              <button class="bet-chip chip-gold" data-bet="1-18">1-18</button>
+              <button class="bet-chip chip-gold" data-bet="19-36">19-36</button>
+            </div>
+            <div class="roulette-bet-info">
+              <p>Current Bet: <span id="roulette-bet-label">None</span></p>
+              <p>Last Result: <span id="roulette-result">—</span></p>
+            </div>
+            <button class="btn btn-gold btn-spin" id="spin-btn">Spin the Wheel</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---- 3. BLACKJACK ---- -->
+      <div class="category-block" data-category="table">
+        <div class="category-header">
+          <div>
+            <h3 class="category-title">🃏 Blackjack</h3>
+            <p class="category-desc">Beat the dealer. Classic 21 — no download required.</p>
+          </div>
+        </div>
+        <div class="blackjack-table">
+          <div class="bj-score-bar">
+            <div class="bj-score"><span class="bj-label">Dealer</span><span class="bj-num" id="dealer-score">0</span></div>
+            <div class="bj-status" id="bj-status">Place your bet to start</div>
+            <div class="bj-score"><span class="bj-label">Player</span><span class="bj-num" id="player-score">0</span></div>
+          </div>
+          <div class="bj-cards-area">
+            <div class="bj-hand">
+              <p class="hand-label">Dealer's Hand</p>
+              <div class="bj-hand-cards" id="dealer-hand"></div>
+            </div>
+            <div class="bj-hand">
+              <p class="hand-label">Your Hand</p>
+              <div class="bj-hand-cards" id="player-hand"></div>
+            </div>
+          </div>
+          <div class="bj-controls">
+            <button class="btn btn-outline" id="bj-hit">Hit</button>
+            <button class="btn btn-outline" id="bj-stand">Stand</button>
+            <button class="btn btn-gold" id="bj-deal">Deal</button>
+          </div>
+          <div class="bj-bank">Balance: $<span id="bj-balance">1000</span> &nbsp;|&nbsp; Bet: $<span id="bj-bet">50</span></div>
+        </div>
+      </div>
+
+      <!-- ---- 4. POKER ---- -->
+      <div class="category-block" data-category="table">
+        <div class="category-header">
+          <div>
+            <h3 class="category-title">♠ Poker</h3>
+            <p class="category-desc">Texas Hold'em, Omaha, and more at every stake level.</p>
+          </div>
+        </div>
+        <div class="poker-table">
+          <div class="poker-community">
+            <p class="hand-label">Community Cards</p>
+            <div class="poker-cards" id="poker-community"></div>
+          </div>
+          <div class="poker-hands-row">
+            <div class="poker-player-hand">
+              <p class="hand-label">Your Hole Cards</p>
+              <div class="poker-cards" id="poker-player"></div>
+            </div>
+          </div>
+          <div class="poker-info-box">
+            <div class="poker-stat"><span>Pot</span><strong>$2,400</strong></div>
+            <div class="poker-stat"><span>Your Bet</span><strong>$200</strong></div>
+            <div class="poker-stat"><span>Hand Rank</span><strong id="poker-rank">—</strong></div>
+          </div>
+          <div class="bj-controls">
+            <button class="btn btn-outline" id="poker-fold">Fold</button>
+            <button class="btn btn-outline" id="poker-call">Call $200</button>
+            <button class="btn btn-gold" id="poker-raise">Raise</button>
+            <button class="btn btn-gold" id="poker-deal">Deal Hand</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---- 5. BACCARAT ---- -->
+      <div class="category-block" data-category="table">
+        <div class="category-header">
+          <div>
+            <h3 class="category-title">🎴 Baccarat</h3>
+            <p class="category-desc">Bet on Banker, Player, or Tie in this elegant classic.</p>
+          </div>
+        </div>
+        <div class="baccarat-table">
+          <div class="baccarat-hands">
+            <div class="bac-hand">
+              <p class="hand-label">Banker</p>
+              <div class="poker-cards" id="bac-banker"></div>
+              <div class="bac-total" id="bac-banker-total">—</div>
+            </div>
+            <div class="bac-vs">VS</div>
+            <div class="bac-hand">
+              <p class="hand-label">Player</p>
+              <div class="poker-cards" id="bac-player"></div>
+              <div class="bac-total" id="bac-player-total">—</div>
+            </div>
+          </div>
+          <div class="baccarat-bets">
+            <button class="btn btn-outline bac-bet" data-bac="banker">Bet Banker (1.95:1)</button>
+            <button class="btn btn-gold bac-bet" data-bac="tie">Bet Tie (8:1)</button>
+            <button class="btn btn-outline bac-bet" data-bac="player">Bet Player (1:1)</button>
+          </div>
+          <button class="btn btn-gold" id="bac-deal" style="margin-top:1rem">Deal Cards</button>
+          <p class="bac-result" id="bac-result"></p>
+        </div>
+      </div>
+
+      <!-- ---- 6. CRAPS ---- -->
+      <div class="category-block" data-category="table">
+        <div class="category-header">
+          <div>
+            <h3 class="category-title">🎲 Craps</h3>
+            <p class="category-desc">Roll the dice and feel the rush of the craps table.</p>
+          </div>
+        </div>
+        <div class="craps-table">
+          <div class="dice-container">
+            <div class="die" id="die1"><div class="die-face" id="die1-face">⚄</div></div>
+            <div class="die" id="die2"><div class="die-face" id="die2-face">⚄</div></div>
+          </div>
+          <div class="craps-info">
+            <p>Total: <strong id="craps-total">—</strong></p>
+            <p>Point: <strong id="craps-point">—</strong></p>
+            <p>Status: <span id="craps-status">Roll to begin</span></p>
+          </div>
+          <div class="craps-bets">
+            <button class="btn btn-outline craps-bet-btn" data-bet="pass">Pass Line</button>
+            <button class="btn btn-outline craps-bet-btn" data-bet="dontpass">Don't Pass</button>
+            <button class="btn btn-outline craps-bet-btn" data-bet="field">Field Bet</button>
+          </div>
+          <button class="btn btn-gold" id="roll-btn">Roll Dice</button>
+        </div>
+      </div>
+
+      <!-- ---- 7. KENO ---- -->
+      <div class="category-block" data-category="slots">
+        <div class="category-header">
+          <div>
+            <h3 class="category-title">🔢 Keno</h3>
+            <p class="category-desc">Pick your numbers and watch the draw unfold.</p>
+          </div>
+        </div>
+        <div class="keno-table">
+          <p class="keno-info">Pick up to <strong>10 numbers</strong> (0 selected)</p>
+          <div class="keno-grid" id="keno-grid"></div>
+          <div class="keno-controls">
+            <button class="btn btn-outline" id="keno-clear">Clear</button>
+            <button class="btn btn-gold" id="keno-draw">Draw!</button>
+          </div>
+          <p class="keno-result" id="keno-result"></p>
+        </div>
+      </div>
+
+      <!-- ---- 8. SIC BO ---- -->
+      <div class="category-block" data-category="table">
+        <div class="category-header">
+          <div>
+            <h3 class="category-title">🎲 Sic Bo</h3>
+            <p class="category-desc">Ancient Chinese dice game — bet on the outcome of three dice.</p>
+          </div>
+        </div>
+        <div class="sicbo-table">
+          <div class="sicbo-dice">
+            <div class="die sicbo-die"><div class="die-face" id="sb-d1">⚀</div></div>
+            <div class="die sicbo-die"><div class="die-face" id="sb-d2">⚀</div></div>
+            <div class="die sicbo-die"><div class="die-face" id="sb-d3">⚀</div></div>
+          </div>
+          <div class="sicbo-bets">
+            <button class="btn btn-outline sicbo-bet" data-bet="small">Small (4-10)</button>
+            <button class="btn btn-outline sicbo-bet" data-bet="big">Big (11-17)</button>
+            <button class="btn btn-gold sicbo-bet" data-bet="triple">Triple</button>
+          </div>
+          <p class="sicbo-result" id="sicbo-result"></p>
+          <button class="btn btn-gold" id="sicbo-roll">Roll Sic Bo</button>
+        </div>
+      </div>
+
+      <!-- ---- 9. VIDEO POKER ---- -->
+      <div class="category-block" data-category="slots">
+        <div class="category-header">
+          <div>
+            <h3 class="category-title">🃏 Video Poker</h3>
+            <p class="category-desc">Jacks or Better — discard and draw for the winning hand.</p>
+          </div>
+        </div>
+        <div class="vpoker-table">
+          <div class="vpoker-cards" id="vpoker-cards"></div>
+          <div class="vpoker-hold-row" id="vpoker-holds"></div>
+          <p class="hand-label" id="vpoker-rank" style="text-align:center;color:var(--gold);font-size:1.1rem;margin:.5rem 0"></p>
+          <div class="bj-controls">
+            <button class="btn btn-outline" id="vpoker-draw" disabled>Draw</button>
+            <button class="btn btn-gold" id="vpoker-deal">Deal</button>
+          </div>
+          <p class="bj-bank">Credits: <span id="vpoker-credits">200</span> &nbsp;|&nbsp; Bet: 5</p>
+        </div>
+      </div>
+
+      <!-- ---- 10. JACKPOT GAMES ---- -->
+      <div class="category-block" data-category="jackpot">
+        <div class="category-header">
+          <div>
+            <h3 class="category-title">💎 Jackpot Games</h3>
+            <p class="category-desc">Life-changing prizes that grow every second.</p>
+          </div>
+        </div>
+        <div class="games-grid" id="jackpot-grid"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== PROMOTIONS ========== -->
+  <section class="promotions-section" id="promotions">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Exclusive Offers</p>
+        <h2 class="section-title">Claim Your Bonus</h2>
+      </div>
+      <div class="promos-grid">
+        <div class="promo-card">
+          <div class="promo-badge">New Players</div>
+          <div class="promo-icon">🎁</div>
+          <h3>Welcome Package</h3>
+          <p class="promo-amount">Up to <strong>$5,000</strong></p>
+          <p class="promo-desc">100% match on your first 3 deposits plus 200 free spins.</p>
+          <button class="btn btn-gold" onclick="openModal('register-modal')">Claim Now</button>
+        </div>
+        <div class="promo-card promo-featured">
+          <div class="promo-badge">Hot Deal</div>
+          <div class="promo-icon">⚡</div>
+          <h3>Weekly Reload</h3>
+          <p class="promo-amount"><strong>50% Reload</strong></p>
+          <p class="promo-desc">Every Monday — get 50% bonus up to $500 on your deposit.</p>
+          <button class="btn btn-gold" onclick="openModal('register-modal')">Claim Now</button>
+        </div>
+        <div class="promo-card">
+          <div class="promo-badge">VIP</div>
+          <div class="promo-icon">👑</div>
+          <h3>High Roller Bonus</h3>
+          <p class="promo-amount">Up to <strong>$20,000</strong></p>
+          <p class="promo-desc">For deposits above $1,000 — exclusive bonuses and a personal VIP host.</p>
+          <button class="btn btn-gold" onclick="openModal('register-modal')">Claim Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VIP SECTION ========== -->
+  <section class="vip-section" id="vip">
+    <div class="container vip-inner">
+      <div class="vip-text">
+        <p class="eyebrow">Loyalty Program</p>
+        <h2 class="section-title">The Royal <span class="gold-gradient">VIP Club</span></h2>
+        <p class="section-desc">Every bet earns you Royal Points. Climb the ranks from Bronze to Diamond and unlock exclusive rewards, cashback, faster withdrawals, and a dedicated account manager.</p>
+        <div class="vip-ranks">
+          <div class="rank bronze"><div class="rank-icon">🥉</div><span>Bronze</span></div>
+          <div class="rank silver"><div class="rank-icon">🥈</div><span>Silver</span></div>
+          <div class="rank gold-r"><div class="rank-icon">🥇</div><span>Gold</span></div>
+          <div class="rank platinum"><div class="rank-icon">💎</div><span>Platinum</span></div>
+          <div class="rank diamond"><div class="rank-icon">👑</div><span>Diamond</span></div>
+        </div>
+        <button class="btn btn-gold btn-lg" onclick="openModal('register-modal')">Join VIP Club</button>
+      </div>
+      <div class="vip-profile-card">
+        <div class="profile-header">
+          <div class="profile-avatar">JR</div>
+          <div>
+            <h4 class="profile-name">James Royal</h4>
+            <span class="profile-rank">💎 Diamond Member</span>
+          </div>
+        </div>
+        <div class="profile-stats">
+          <div class="p-stat"><span>Balance</span><strong>$12,450.00</strong></div>
+          <div class="p-stat"><span>Royal Points</span><strong>48,200 pts</strong></div>
+          <div class="p-stat"><span>This Month</span><strong>$3,200 wagered</strong></div>
+          <div class="p-stat"><span>Level Progress</span>
+            <div class="progress-bar"><div class="progress-fill" style="width:72%"></div></div>
+            <small>72% to next level</small>
+          </div>
+        </div>
+        <div class="profile-actions">
+          <button class="btn btn-gold">Deposit</button>
+          <button class="btn btn-outline">Withdraw</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" id="support">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-crown">♛</span>
+            <span class="logo-text">Royal<span class="gold">Play</span></span>
+          </a>
+          <p class="footer-tagline">The premier destination for online casino entertainment. Play responsibly and enjoy the thrill.</p>
+          <div class="footer-badges">
+            <span class="trust-badge">🔒 SSL Secured</span>
+            <span class="trust-badge">✅ Licensed</span>
+            <span class="trust-badge">🛡 Responsible Gaming</span>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h5>Games</h5>
+          <ul>
+            <li><a href="#">Slots</a></li>
+            <li><a href="#">Roulette</a></li>
+            <li><a href="#">Blackjack</a></li>
+            <li><a href="#">Poker</a></li>
+            <li><a href="#">Live Casino</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Affiliates</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h5>Support</h5>
+          <ul>
+            <li><a href="mailto:support@royalplay.com">support@royalplay.com</a></li>
+            <li><a href="#">Live Chat</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Responsible Gaming</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-legal">Royal Play Casino operates under license. Gambling can be addictive — play responsibly. 18+ only. If you need help, visit <a href="#">BeGambleAware.org</a>.</p>
+        <p>© 2025 Royal Play Casino. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== MODALS ========== -->
+  <!-- Login Modal -->
+  <div class="modal-overlay" id="login-modal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('login-modal')">✕</button>
+      <div class="modal-logo">♛ Royal Play</div>
+      <h3 class="modal-title">Welcome Back</h3>
+      <div class="modal-form">
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" class="form-input" placeholder="your@email.com" />
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" class="form-input" placeholder="••••••••" />
+        </div>
+        <button class="btn btn-gold btn-full">Log In</button>
+        <p class="modal-switch">Don't have an account? <a href="#" onclick="switchModal('login-modal','register-modal')">Sign Up</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Register Modal -->
+  <div class="modal-overlay" id="register-modal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('register-modal')">✕</button>
+      <div class="modal-logo">♛ Royal Play</div>
+      <h3 class="modal-title">Create Account</h3>
+      <div class="modal-form">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" class="form-input" placeholder="John Royal" />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" class="form-input" placeholder="your@email.com" />
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" class="form-input" placeholder="••••••••" />
+        </div>
+        <div class="form-group form-check">
+          <input type="checkbox" id="terms-check" />
+          <label for="terms-check">I agree to the <a href="#">Terms</a> and confirm I am 18+</label>
+        </div>
+        <button class="btn btn-gold btn-full">Create My Account</button>
+        <p class="modal-switch">Already a member? <a href="#" onclick="switchModal('register-modal','login-modal')">Log In</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">▲</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
